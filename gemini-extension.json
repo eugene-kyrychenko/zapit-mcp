@@ -1,0 +1,10 @@
+{
+  "name": "zapit",
+  "version": "1.0.0",
+  "description": "Ukrainian IT job market: live vacancies, salaries and in-demand skills. Ask in plain English or Ukrainian.",
+  "mcpServers": {
+    "zapit": {
+      "httpUrl": "https://zapit.work/mcp"
+    }
+  }
+}

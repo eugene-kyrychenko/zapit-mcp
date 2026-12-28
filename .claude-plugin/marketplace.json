@@ -1,0 +1,16 @@
+{
+  "name": "zapit",
+  "owner": { "name": "zapit.work", "url": "https://zapit.work" },
+  "metadata": {
+    "description": "IT-вакансії України в агенті: вакансії, зарплати й навички. Ukrainian IT job market for AI agents."
+  },
+  "plugins": [
+    {
+      "name": "zapit",
+      "source": "./",
+      "description": "IT-вакансії України, зарплати й навички через MCP-сервер zapit.work. Ukrainian IT jobs, salaries and skills.",
+      "category": "productivity",
+      "homepage": "https://zapit.work/agents"
+    }
+  ]
+}

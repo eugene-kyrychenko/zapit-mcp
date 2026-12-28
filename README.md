@@ -19,6 +19,21 @@ claude mcp add --transport http zapit https://zapit.work/mcp
 
 Then run `/mcp`, choose zapit and sign in.
 
+Or install the plugin, which adds the server and a skill that teaches the agent how to ask:
+
+```
+/plugin marketplace add eugene-kyrychenko/zapit-mcp
+/plugin install zapit@zapit
+```
+
+**Gemini CLI**
+
+```bash
+gemini extensions install https://github.com/eugene-kyrychenko/zapit-mcp
+```
+
+Then run `/mcp auth zapit` and sign in.
+
 **Cursor**, in `~/.cursor/mcp.json`:
 
 ```json

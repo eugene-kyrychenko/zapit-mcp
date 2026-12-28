@@ -1,0 +1,9 @@
+{
+  "name": "zapit",
+  "version": "1.0.0",
+  "description": "IT-вакансії України, зарплати й навички через MCP-сервер zapit.work. Ukrainian IT jobs, salaries and skills.",
+  "author": { "name": "zapit.work", "url": "https://zapit.work" },
+  "homepage": "https://zapit.work/agents",
+  "license": "MIT",
+  "keywords": ["jobs", "ukraine", "it-jobs", "salary", "career", "вакансії", "mcp"]
+}

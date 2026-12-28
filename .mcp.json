@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "zapit": { "type": "http", "url": "https://zapit.work/mcp" }
+  }
+}
