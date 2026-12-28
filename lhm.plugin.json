@@ -1,0 +1,49 @@
+{
+  "identifier": "eugene-kyrychenko-zapit",
+  "name": "zapit",
+  "version": "1.0.0",
+  "description": "Ukrainian IT job market for AI agents: open vacancies, salaries by role, level, city and tech, skills in demand and what to learn next. Hosted server, OAuth sign-in, no API key.",
+  "author": "zapit",
+  "authorUrl": "https://zapit.work",
+  "homepage": "https://zapit.work/en/agents",
+  "icon": "https://zapit.work/apple-touch-icon.png",
+  "category": "business",
+  "cloudEndpoint": "https://zapit.work/mcp",
+  "tags": [
+    "jobs",
+    "careers",
+    "salaries",
+    "ukraine",
+    "it-jobs",
+    "skills"
+  ],
+  "tools": [
+    {
+      "name": "ask_zapit",
+      "title": "Ask zapit.work",
+      "description": "Ask zapit.work about the Ukrainian IT job market: open vacancies, salaries by role, level, city and tech, which skills are in demand, what to learn next and in which order. Answers are computed from the live job corpus and include links to vacancies. Takes one self-contained question; context from the conversation (role, level, stack, city) is not seen unless it is in the question. The answer comes in the language of the question. Each call counts toward the user's daily zapit limit.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000,
+            "description": "A self-contained question about Ukrainian IT jobs, salaries or skills."
+          }
+        },
+        "required": [
+          "question"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Ask zapit.work",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    }
+  ]
+}
